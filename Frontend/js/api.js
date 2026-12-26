@@ -4,7 +4,10 @@
  * Deployment: set window.BANK_LEDGER_API_URL before this file is loaded,
  * or replace the default with your deployed backend URL (ending in /api).
  */
-const API_BASE = (window.BANK_LEDGER_API_URL || "http://localhost:3000/api").replace(/\/$/, "");
+const DEFAULT_API_BASE = ["localhost", "127.0.0.1"].includes(window.location.hostname)
+  ? "http://localhost:3000/api"
+  : "https://YOUR-BACKEND-DEPLOYMENT-URL/api";
+const API_BASE = (window.BANK_LEDGER_API_URL || DEFAULT_API_BASE).replace(/\/$/, "");
 
 function getAuthToken() {
   return localStorage.getItem("token");
