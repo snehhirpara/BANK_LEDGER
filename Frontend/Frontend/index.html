@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101828" />
+  <title>Bank Ledger | Secure Banking</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="auth-body">
+  <main class="auth-layout">
+    <section class="auth-intro">
+      <div class="brand-mark">BL</div>
+      <p class="eyebrow">PERSONAL FINANCE, MADE CLEAR</p>
+      <h1>Banking built around<br><span>accountability.</span></h1>
+      <p class="intro-copy">Manage your accounts and track transfers with a clear double-entry ledger.</p>
+      <div class="intro-foot">Secure Double-Entry Ledger System</div>
+    </section>
+    <section class="auth-card">
+      <div class="mobile-brand"><span class="brand-mark small">BL</span><span>Bank Ledger</span></div>
+      <h2>Welcome</h2>
+      <p class="subtitle">Sign in or create your account to continue.</p>
+      <div class="tabs" role="tablist" aria-label="Authentication">
+        <button type="button" id="loginTab" class="active" role="tab" aria-selected="true">Sign in</button>
+        <button type="button" id="registerTab" role="tab" aria-selected="false">Create account</button>
+      </div>
+      <div id="authMessage" class="message" role="status" aria-live="polite"></div>
+      <form id="loginForm">
+        <div class="form-group"><label for="loginEmail">Email address</label><input type="email" id="loginEmail" autocomplete="email" required placeholder="name@example.com" /></div>
+        <div class="form-group"><label for="loginPassword">Password</label><input type="password" id="loginPassword" autocomplete="current-password" required placeholder="Enter your password" /></div>
+        <button type="submit" class="btn-primary btn-block" id="loginButton">Sign in <span aria-hidden="true">→</span></button>
+      </form>
+      <form id="registerForm" hidden>
+        <div class="form-group"><label for="regName">Full name</label><input type="text" id="regName" autocomplete="name" required minlength="2" placeholder="Your full name" /></div>
+        <div class="form-group"><label for="regEmail">Email address</label><input type="email" id="regEmail" autocomplete="email" required placeholder="name@example.com" /></div>
+        <div class="form-group"><label for="regPassword">Password</label><input type="password" id="regPassword" autocomplete="new-password" required minlength="6" placeholder="At least 6 characters" /><small>Use at least 6 characters.</small></div>
+        <button type="submit" class="btn-primary btn-block" id="registerButton">Create account <span aria-hidden="true">→</span></button>
+      </form>
+      <p class="auth-note">Your account credentials are handled by the Bank Ledger backend.</p>
+    </section>
+  </main>
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
